@@ -1,0 +1,14 @@
+FF-264 | VERIFICAÇÕES ANTES DA ENTREGA (caderno Colab, lacunas A–F)
+
+[ ] Aquecimento A → B → C executado; comparei BDF e RK45 com k2 = 20 s⁻¹
+[ ] Lacunas A–F: todos os verificadores mostram "Lacuna X completa e correta"
+[ ] Lacuna D: a conservação de núcleos de Ar passou
+[ ] Lacuna E: P_el = P_e,in + P_i,c + P_outros e P_outros ≥ 0 (P_sec não somado de novo)
+[ ] Caso nominal (2.1): ne ≈ 6,02e15 m⁻³, Te ≈ 1,659 eV, Vd ≈ 502,5 V, Id ≈ 7,38 mA
+[ ] GRUPO definido corretamente na seção 2.2 (pressão do meu grupo)
+[ ] C1: transientes e partição; C1b: BDF × Radau em três tolerâncias, comentado
+[ ] C2: CSV das 27 condições, INCLUSIVE os casos sem solução positiva (coluna status)
+[ ] C3, C4 e C5 executados; figuras com unidades nos eixos
+[ ] Resíduo máximo de cada caso usado < 1e-3 (coluna residuo_max)
+[ ] Caderno executado do início ao fim antes de salvar (Ambiente de execução → Executar tudo)
+[ ] Não declarei previsão de ruptura, acendimento ou concordância com dados experimentais
